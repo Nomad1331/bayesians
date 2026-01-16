@@ -25,6 +25,7 @@ import { SuspectRanking } from '@/components/SuspectRanking';
 import { SuspectList } from '@/components/SuspectList';
 import { EvidenceList } from '@/components/EvidenceList';
 import { AuditLog } from '@/components/AuditLog';
+import { ThemeToggle } from '@/components/ThemeToggle';
 
 export default function CasePage() {
   const { id } = useParams<{ id: string }>();
@@ -137,16 +138,19 @@ export default function CasePage() {
     <div className="min-h-screen bg-background">
       <header className="border-b bg-card">
         <div className="container py-4">
-          <div className="flex items-center gap-4">
-            <Button variant="ghost" size="icon" onClick={() => navigate('/')}>
-              <ArrowLeft className="h-4 w-4" />
-            </Button>
-            <div>
-              <h1 className="text-xl font-semibold">{caseData.name}</h1>
-              {caseData.description && (
-                <p className="text-sm text-muted-foreground">{caseData.description}</p>
-              )}
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-4">
+              <Button variant="ghost" size="icon" onClick={() => navigate('/')}>
+                <ArrowLeft className="h-4 w-4" />
+              </Button>
+              <div>
+                <h1 className="text-xl font-semibold">{caseData.name}</h1>
+                {caseData.description && (
+                  <p className="text-sm text-muted-foreground">{caseData.description}</p>
+                )}
+              </div>
             </div>
+            <ThemeToggle />
           </div>
         </div>
       </header>
