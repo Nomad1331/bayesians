@@ -1,4 +1,4 @@
-# Bayesian Case Assistant
+# Baayesian Case Assistant
 
 A decision support tool for organizing and weighing evidence using structured Bayesian rules. This application assists investigators in ranking suspects based on evidence without making guilt determinations or replacing professional investigation
 
