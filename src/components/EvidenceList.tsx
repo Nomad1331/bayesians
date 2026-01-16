@@ -1,16 +1,18 @@
 import { Evidence, Suspect } from '@/types';
 import { Switch } from '@/components/ui/switch';
 import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
 import { getTypeLabel, getStrengthLabel } from '@/lib/bayesian';
-import { FileText, AlertTriangle, Clock } from 'lucide-react';
+import { FileText, AlertTriangle, Clock, Trash2 } from 'lucide-react';
 
 interface EvidenceListProps {
   evidence: Evidence[];
   suspects: Suspect[];
   onToggleEvidence: (evidenceId: string, enabled: boolean) => void;
+  onDeleteEvidence?: (evidenceId: string) => void;
 }
 
-export function EvidenceList({ evidence, suspects, onToggleEvidence }: EvidenceListProps) {
+export function EvidenceList({ evidence, suspects, onToggleEvidence, onDeleteEvidence }: EvidenceListProps) {
   const getSuspectNames = (ids: string[]) => {
     return ids.map(id => {
       const suspect = suspects.find(s => s.id === id);
@@ -78,6 +80,16 @@ export function EvidenceList({ evidence, suspects, onToggleEvidence }: EvidenceL
                   checked={item.isEnabled}
                   onCheckedChange={(enabled) => onToggleEvidence(item.id, enabled)}
                 />
+                {onDeleteEvidence && (
+                  <Button
+                    variant="ghost"
+                    size="icon"
+                    className="h-8 w-8 text-muted-foreground hover:text-destructive"
+                    onClick={() => onDeleteEvidence(item.id)}
+                  >
+                    <Trash2 className="h-4 w-4" />
+                  </Button>
+                )}
               </div>
             </div>
           </div>

@@ -4,6 +4,25 @@ All notable changes to the Bayesian Case Assistant will be documented in this fi
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.2.0] - 2026-01-16
+
+### Added
+- **Evidence Deletion**: Users can now delete evidence items with a trash icon button
+- **Tutorial/Onboarding Modal**: Comprehensive in-app tutorial accessible via help icon in header
+- Explains the full workflow: creating cases, adding suspects, entering evidence, analyzing rankings, and reviewing audit logs
+- Includes tips for best practices in Bayesian analysis
+
+### Changed
+- **Dark Mode Overhaul**: Completely redesigned dark theme with deeper blacks, better contrast, and vibrant accent colors
+- Dark background now uses proper dark tones instead of muddy greys
+
+### Technical
+- Added `TutorialDialog` component with step-by-step guide
+- Extended `EvidenceList` component with delete functionality
+- Updated CSS variables for improved dark mode aesthetics
+
+---
+
 ## [1.1.0] - 2026-01-16
 
 ### Added

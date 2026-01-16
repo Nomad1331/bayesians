@@ -54,49 +54,49 @@
   }
 
   .dark {
-    --background: 220 20% 10%;
-    --foreground: 210 20% 95%;
+    --background: 222 47% 5%;
+    --foreground: 210 40% 98%;
 
-    --card: 220 20% 13%;
-    --card-foreground: 210 20% 95%;
+    --card: 222 47% 8%;
+    --card-foreground: 210 40% 98%;
 
-    --popover: 220 20% 13%;
-    --popover-foreground: 210 20% 95%;
+    --popover: 222 47% 8%;
+    --popover-foreground: 210 40% 98%;
 
-    --primary: 205 65% 55%;
-    --primary-foreground: 220 20% 10%;
+    --primary: 199 89% 48%;
+    --primary-foreground: 222 47% 5%;
 
-    --secondary: 220 15% 20%;
-    --secondary-foreground: 210 20% 90%;
+    --secondary: 217 33% 15%;
+    --secondary-foreground: 210 40% 95%;
 
-    --muted: 220 15% 18%;
-    --muted-foreground: 215 15% 60%;
+    --muted: 217 33% 12%;
+    --muted-foreground: 215 20% 55%;
 
-    --accent: 205 65% 50%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 199 89% 48%;
+    --accent-foreground: 222 47% 5%;
 
-    --destructive: 0 60% 50%;
+    --destructive: 0 72% 51%;
     --destructive-foreground: 0 0% 100%;
 
-    --success: 145 55% 45%;
+    --success: 142 71% 45%;
     --success-foreground: 0 0% 100%;
 
-    --warning: 38 85% 55%;
-    --warning-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 0%;
 
-    --border: 220 15% 22%;
-    --input: 220 15% 22%;
-    --ring: 205 65% 50%;
+    --border: 217 33% 15%;
+    --input: 217 33% 15%;
+    --ring: 199 89% 48%;
 
     /* Probability bar colors */
-    --probability-high: 205 65% 50%;
-    --probability-medium: 205 50% 45%;
-    --probability-low: 220 15% 35%;
+    --probability-high: 199 89% 48%;
+    --probability-medium: 199 70% 40%;
+    --probability-low: 217 33% 25%;
 
     /* Change indicators */
-    --change-positive: 145 55% 45%;
-    --change-negative: 0 60% 50%;
-    --change-neutral: 215 15% 60%;
+    --change-positive: 142 71% 45%;
+    --change-negative: 0 72% 51%;
+    --change-neutral: 215 20% 55%;
   }
 }
 
