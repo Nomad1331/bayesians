@@ -10,6 +10,7 @@ import {
   getEvidenceForCase, 
   getSnapshotsForCase,
   saveEvidence,
+  deleteEvidence as deleteEvidenceFromStorage,
   deleteSuspect,
   saveSnapshot,
   generateId,
@@ -26,6 +27,7 @@ import { SuspectList } from '@/components/SuspectList';
 import { EvidenceList } from '@/components/EvidenceList';
 import { AuditLog } from '@/components/AuditLog';
 import { ThemeToggle } from '@/components/ThemeToggle';
+import { TutorialDialog } from '@/components/TutorialDialog';
 
 export default function CasePage() {
   const { id } = useParams<{ id: string }>();
@@ -124,6 +126,17 @@ export default function CasePage() {
     setLatestChange(`${action}: ${changedEvidence?.description.substring(0, 50)}...`);
   };
 
+  const handleDeleteEvidence = (evidenceId: string) => {
+    const deletedEvidence = evidence.find(e => e.id === evidenceId);
+    deleteEvidenceFromStorage(evidenceId);
+    const updated = evidence.filter(e => e.id !== evidenceId);
+    setEvidence(updated);
+    
+    if (deletedEvidence) {
+      setLatestChange(`Deleted evidence: ${deletedEvidence.description.substring(0, 50)}...`);
+    }
+  };
+
   if (!caseData) {
     return (
       <div className="min-h-screen flex items-center justify-center">
@@ -150,7 +163,10 @@ export default function CasePage() {
                 )}
               </div>
             </div>
-            <ThemeToggle />
+            <div className="flex items-center gap-1">
+              <TutorialDialog />
+              <ThemeToggle />
+            </div>
           </div>
         </div>
       </header>
@@ -189,6 +205,7 @@ export default function CasePage() {
                   evidence={evidence} 
                   suspects={suspects}
                   onToggleEvidence={handleToggleEvidence}
+                  onDeleteEvidence={handleDeleteEvidence}
                 />
               </div>
             </div>
