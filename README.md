@@ -1,73 +1,56 @@
-# Welcome to your Lovable project
+# Bayesian Case Assistant
 
-## Project Info
+A decision support tool for organizing and weighing evidence using structured Bayesian rules. This application assists investigators in ranking suspects based on evidence without making guilt determinations or replacing professional investigation.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Features
 
-## How can I edit this code?
+- **Case Management**: Create and manage multiple investigation cases
+- **Suspect Tracking**: Add suspects with optional access and motive flags
+- **Evidence Classification**: Classify evidence by type and diagnostic strength
+- **Probability Ranking**: Real-time suspect rankings using Bayesian inference
+- **Audit Trail**: Complete history of all probability calculations
+- **Dark/Light Mode**: Toggle between themes for comfortable viewing
 
-There are several ways of editing your application.
+## Tech Stack
 
-**Use Lovable**
+- React 18 + TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui components
+- React Router DOM
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+```bash
+# Install dependencies
+npm install
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
+
+# Build for production
+npm run build
 ```
 
-**Edit a file directly in GitHub**
+## How It Works
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+1. **Create a Case**: Start with a new investigation case
+2. **Add Suspects**: Enter suspects with optional access/motive flags
+3. **Enter Evidence**: Classify each piece of evidence by type and strength
+4. **View Rankings**: See probability rankings update in real-time
+5. **Review Audit Log**: Check the complete calculation history
 
-**Use GitHub Codespaces**
+## Important Notes
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- This tool does NOT use AI for calculations
+- All probability calculations use fixed, auditable diagnostic weights
+- Data is stored locally in your browser
+- No server-side processing or data collection
 
-## What technologies are used for this project?
+## Deployment
 
-This project is built with:
+Deployed on Vercel: [bayesian.vercel.app](https://bayesian.vercel.app)
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## License
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+MIT
